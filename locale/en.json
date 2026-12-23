@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skydive desktop collaboration",
+    "description": "Bring Skydive-style desktop collaboration to DeepSeek Harness: let the model observe, act and explain in short feedback loops with boxes, rings, arrows and text over authorized app windows. The Skydive button beside the composer fills in a /skydive starter message for you to review and send. Requires the built-in Computer Use and Application cast. Voice input and read aloud are separate official experimental bundles and need a restart after enabling. The model receives discrete screenshots only when a tool asks for them, not a continuous video stream. Marks are non-interactive, appear only over the current turn's desktop previews, and grant no authority."
+  }
+}
