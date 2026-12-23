@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skydive 桌面协作",
+    "description": "在 DeepSeek Harness 中提供 Skydive 式桌面协作：让 AI 在你授权的应用里边观察、边操作、边用框选、圈注、箭头和文字讲解，并帮助模型按短反馈循环工作。输入框旁的 Skydive 按钮会填入 /skydive 启动消息，由你确认后发送。需要启用内置 Computer Use 与 Application cast。语音输入和朗读是另外的官方实验插件，启用后需重启 DSH。模型只在调用截图工具时收到离散画面，不是实时视频流；标注不可交互，只显示在当前轮次的桌面预览中，不代表任何权限。"
+  }
+}
